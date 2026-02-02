@@ -1,0 +1,27 @@
+.click_button{
+                background-color: rgb(59, 145, 216);
+                color: white;
+                border: none;
+                padding: 10px;
+                border-radius: 2px;
+                padding-left: 16px;
+                padding-right: 16px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                margin-bottom: 10px;
+                cursor: pointer;
+                font-family: Arial;
+            }
+            .click_button:hover{
+                background-color: rgb(127, 177, 212);
+            }
+            .welcome_text{
+                font-family: Arial;
+                font-size: 40px;
+                color: rgb(37, 99, 233);
+            }
+            .discription_text{
+                font-family: Verdana;
+                font-size: 20px;
+                color: rgb(100, 100, 100);
+            }
